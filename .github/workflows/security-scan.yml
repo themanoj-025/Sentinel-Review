@@ -36,6 +36,7 @@ jobs:
         with:
           image-ref: sentinel-review:${{ github.sha }}
           format: table
+          output: trivy-image-results.txt
           exit-code: "1"
           severity: CRITICAL,HIGH
           ignore-unfixed: true
@@ -59,6 +60,7 @@ jobs:
           scan-type: fs
           scan-ref: .
           format: table
+          output: trivy-results.txt
           exit-code: "1"
           severity: CRITICAL,HIGH
           ignore-unfixed: true
@@ -70,6 +72,6 @@ jobs:
         with:
           name: trivy-report
           path: |
-            trivy-results-*.json
-            trivy-image-results-*.json
+            trivy-results.txt
+            trivy-image-results.txt
           retention-days: 30

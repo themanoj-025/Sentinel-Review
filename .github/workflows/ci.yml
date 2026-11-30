@@ -178,13 +178,13 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
+      - name: Install Semgrep
+        # The semgrep/semgrep-action marketplace action is deprecated;
+        # install the CLI directly instead.
+        run: pip install semgrep
+
       - name: Run Semgrep on codebase
-        uses: semgrep/semgrep-action@713efdd345f3035192eaa63f56867b88e63e4e5d # v1
-        with:
-          config: p/python
-        env:
-          SEMGREP_APP_TOKEN: ""
-        # Pinned to commit SHA for supply-chain security
+        run: semgrep --config p/python --error --sarif --output semgrep.sarif .
 
   # Optional: verify docker-compose up works
   docker-compose:
@@ -202,7 +202,7 @@ jobs:
 
       - name: Check web service health
         run: |
-          curl --retry 5 --retry-delay 5 --retry-connrefused http://localhost:8000/ || true
+          curl --retry 5 --retry-delay 5 --retry-connrefused --fail http://localhost:8000/
 
       - name: Tear down
         run: docker compose down -v
