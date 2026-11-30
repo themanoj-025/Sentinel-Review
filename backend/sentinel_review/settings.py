@@ -139,7 +139,17 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 # CORS
 
 CORS_ALLOW_ALL_ORIGINS = DEBUG
-CORS_ALLOWED_ORIGINS = os.environ.get("CORS_ALLOWED_ORIGINS", "").split(",") if not DEBUG else []
+# Blank entries (e.g. the unset default) fail django-cors-headers' system
+# check, which aborts startup. Keep only real origins.
+CORS_ALLOWED_ORIGINS = (
+    [
+        origin.strip()
+        for origin in os.environ.get("CORS_ALLOWED_ORIGINS", "").split(",")
+        if origin.strip()
+    ]
+    if not DEBUG
+    else []
+)
 
 # REST Framework
 
