@@ -19,7 +19,7 @@ httpx>=0.29.0,<0.30
 httpx-sse>=0.4.3,<0.5
 
 # LLM
-anthropic>=2.11.0,<2.12
+anthropic>=2.14.0,<2.15
 openai>=3.57.0,<3.58
 mcp>=2.3.0,<2.4
 protobuf>=7.36.2,<7.37
