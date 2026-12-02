@@ -178,9 +178,14 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.12"
+
       - name: Install Semgrep
         # The semgrep/semgrep-action marketplace action is deprecated;
-        # install the CLI directly instead.
+        # install the CLI directly instead. setup-python keeps the interpreter
+        # (and pip target) deterministic instead of relying on the runner's.
         run: pip install semgrep
 
       - name: Run Semgrep on codebase
