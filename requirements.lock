@@ -2,7 +2,7 @@ amqp==5.4.2
     # via kombu
 annotated-types==0.8.0
     # via pydantic
-anthropic==2.11.0
+anthropic==2.17.0
     # via -r requirements.txt
 anyio==4.15.1
     # via
@@ -50,7 +50,7 @@ cryptography==50.0.1
     # via pyjwt
 dj-database-url==3.1.2
     # via -r requirements.txt
-django==5.2.19
+django==5.2.20
     # via
     #   -r requirements.txt
     #   dj-database-url
@@ -81,7 +81,7 @@ httpcore==1.0.9
     # via httpx
 httpcore2==2.13.1
     # via httpx2
-httpx==0.28.1
+httpx==0.29.0
     # via -r requirements.txt
 httpx-sse==0.4.3
     # via -r requirements.txt
@@ -113,7 +113,7 @@ mcp==2.3.0
     # via -r requirements.txt
 mcp-types==2.3.0
     # via mcp
-openai==3.57.0
+openai==3.63.0
     # via -r requirements.txt
 opentelemetry-api==1.45.0
     # via
