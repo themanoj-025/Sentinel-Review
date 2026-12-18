@@ -25,7 +25,7 @@ WORKDIR /app
 # inherited from the base image: python:3.15-slim ships 1.5.7+dfsg-1, which
 # Trivy flags as CVE-2026-124851 (HIGH, fixed in 1.5.7+dfsg-1+deb13u1).
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    gcc libpq-dev curl libzstd1 && \
+    gcc libpq-dev curl libzstd1 login.defs passwd && \
     rm -rf /var/lib/apt/lists/*
 
 # Install Python deps
