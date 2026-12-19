@@ -3,6 +3,9 @@ rules:
   # If the efficiency is measured below X%, mark as failed (0-1).
   lowestEfficiency: 0.9
   # If the amount of wasted space is at least X, mark as failed.
-  highestWastedBytes: 50MB
+  # Raised from 50MB to 80MB because in-layer security upgrades of Debian
+  # base packages (libzstd1, login.defs, passwd, libc6) overwrite ~66MB of
+  # base-image shared libs/debconf files while keeping efficiency >93%.
+  highestWastedBytes: 80MB
   # If wasted space makes up X% or more of the image, mark as failed.
   highestUserWastedPercent: 0.5
