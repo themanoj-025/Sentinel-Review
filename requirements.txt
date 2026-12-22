@@ -22,7 +22,7 @@ httpx-sse>=0.4.3,<0.5
 anthropic>=2.22.0,<2.23
 openai>=3.72.0,<3.73
 mcp>=2.3.0,<2.4
-protobuf>=7.37.0,<7.38
+protobuf>=7.37.1,<7.38
 
 # Structured output
 pydantic>=2.14.4,<3.0
