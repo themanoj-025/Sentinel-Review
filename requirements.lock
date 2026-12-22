@@ -2,7 +2,7 @@ amqp==5.4.2
     # via kombu
 annotated-types==0.8.0
     # via pydantic
-anthropic==2.20.0
+anthropic==2.23.0
     # via -r requirements.txt
 anyio==4.15.1
     # via
@@ -107,11 +107,11 @@ jsonschema-specifications==2025.9.1
     # via jsonschema
 kombu==5.7.0
     # via celery
-mcp==2.3.0
+mcp==2.4.0
     # via -r requirements.txt
-mcp-types==2.3.0
+mcp-types==2.4.0
     # via mcp
-openai==3.66.0
+openai==3.74.1
     # via -r requirements.txt
 opentelemetry-api==1.45.0
     # via
@@ -119,11 +119,11 @@ opentelemetry-api==1.45.0
     #   mcp
 packaging==26.3
     # via kombu
-prometheus-client==0.26.0
+prometheus-client==0.27.0
     # via -r requirements.txt
 prompt-toolkit==3.0.53
     # via click-repl
-protobuf==7.37.0
+protobuf==7.37.1
     # via -r requirements.txt
 psycopg==3.3.10
     # via -r requirements.txt
@@ -151,8 +151,6 @@ python-dateutil==2.9.0.post0
 python-dotenv==1.2.4
     # via -r requirements.txt
 python-multipart==0.0.32
-    # via mcp
-pywin32==312
     # via mcp
 pyyaml==6.0.3
     # via drf-spectacular
@@ -208,12 +206,6 @@ typing-inspection==0.4.4
     # via
     #   mcp
     #   pydantic
-tzdata==2026.6
-    # via
-    #   django
-    #   kombu
-    #   psycopg
-    #   tzlocal
 tzlocal==5.4.4
     # via celery
 uritemplate==4.2.0
