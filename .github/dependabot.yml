@@ -13,6 +13,8 @@ updates:
     ignore:
       - dependency-name: "redis"
         versions: [">=6.5"]
+      - dependency-name: "python-dateutil"
+        versions: [">=4.0.0"]
 
   # GitHub Actions
   - package-ecosystem: "github-actions"
