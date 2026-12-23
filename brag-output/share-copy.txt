@@ -1,0 +1,3 @@
+Sentinel Review: Autonomous GitHub PR-review agent that reads pull request diffs in full repository
+
+https://github.com/themanoj-025/sentinel-review
