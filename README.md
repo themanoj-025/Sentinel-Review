@@ -9,7 +9,7 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/themanoj-025/Sentinel-Review/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/themanoj-025/Sentinel-Review/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
-[![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg?style=flat-square)](https://www.python.org/)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.12-blue.svg?style=flat-square)](https://www.python.org/)
 [![Django 5.1](https://img.shields.io/badge/Django-5.1-success.svg?style=flat-square)](https://www.djangoproject.com/)
 [![Celery + Redis](https://img.shields.io/badge/Async-Celery%20%2B%20Redis-37814A.svg?style=flat-square)](https://docs.celeryq.dev/)
 [![Tests: 352 Passing](https://img.shields.io/badge/Tests-352%20Passing-brightgreen.svg?style=flat-square)](backend/tests/)
