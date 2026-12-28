@@ -111,7 +111,7 @@ mcp==2.4.0
     # via -r requirements.txt
 mcp-types==2.4.0
     # via mcp
-openai==3.74.1
+openai==3.76.1
     # via -r requirements.txt
 opentelemetry-api==1.45.0
     # via
