@@ -125,9 +125,9 @@ prompt-toolkit==3.0.53
     # via click-repl
 protobuf==7.37.1
     # via -r requirements.txt
-psycopg==3.3.10
+psycopg==3.3.11
     # via -r requirements.txt
-psycopg-binary==3.3.10
+psycopg-binary==3.3.11
     # via psycopg
 pycparser==3.0
     # via cffi
