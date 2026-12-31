@@ -4,7 +4,7 @@ services:
     environment:
       POSTGRES_DB: sentinel_review
       POSTGRES_USER: sentinel
-      POSTGRES_PASSWORD: sentinel  # pragma: allowlist secret
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-sentinel}  # pragma: allowlist secret
     volumes:
       - postgres_data:/var/lib/postgresql/data
     ports:
