@@ -1,5 +1,5 @@
 # ── Frontend build stage ───────────────────────────────────────────────
-FROM node:26-alpine AS frontend
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS frontend
 
 WORKDIR /build
 
@@ -13,7 +13,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # ── Python runtime stage ───────────────────────────────────────────────
-FROM python:3.15-slim
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
